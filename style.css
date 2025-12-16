@@ -1,0 +1,177 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: rgb(252, 252, 252);
+    font-family:Helvetica;
+}
+
+ul{
+    list-style: none;
+}
+.nav1{
+    
+    background-color: #004797;
+    width: 100%;
+    align-items: center;
+    
+}
+.nav1 ul{
+    display: flex;
+    list-style: none;
+    width: 100%;
+    justify-content: end;
+    padding: 1px;
+    gap: 20px;
+}
+.nav1 ul li a{
+
+    color: white;
+}
+.nav2{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    background-color: #004797;
+    width: 100%;
+    align-items: center;
+    border-bottom: 5px orange solid;
+    
+}
+.nav2 .imagen{
+    padding: 12px;
+    height: 100%;
+    display: flex;
+    margin-left: 5vw;
+    align-items: center;
+}
+
+.nav2 .busqueda{
+    display: flex;
+    align-items: center;
+    margin-left: 0vh;
+}
+.nav2 .busqueda input{
+width: 60vh;
+height: 6vh;
+border-radius: 1vh;
+}
+.nav2 .boton{
+    display: flex;
+    align-items: center;
+    margin-left: 15vh;
+}
+.nav2 .boton button {
+    color: white;
+    background: none;
+    border: none;
+
+}
+.nav2 .boton img{
+    width: 12vh;
+    height: 6vh;
+    padding-right: 5vh;
+    padding-left: 5vh;
+}
+.nav2 .boton p{
+    color: rgb(241, 241, 241);
+    text-align: center;
+
+}
+.nav2 .boton .separacion{
+    border-left: 2px solid white;
+    height: 7vh;
+}
+
+.opciones{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 5px;
+}
+.opciones li a{
+    color :#004797
+}
+
+.opciones li::marker{
+    content: "|";
+    color: #004797;
+}
+
+.compras{
+    display: grid;
+    grid-template-rows: 1fr auto; /* arriba libre | abajo categorías */
+    background-image: url("Gemini_Generated_Image_gz6vvdgz6vvdgz6v.png");
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+    padding-left: 20px;
+    padding-right: 20px;
+    
+
+}
+.compras .productos {
+    display: flex;
+    flex-wrap: wrap;
+    grid-row: 2;
+    align-items: space-around;
+    
+}
+
+.compras .productos .categorias{
+    display: grid;
+    grid-template-columns:repeat(12,1fr);
+    list-style: none;
+    margin-top: auto;
+    gap: 12px;
+    padding: 0 5px;
+    
+}
+.compras .productos button img{
+    width: 15vh;
+    height: 15vh;
+
+}
+.info{
+    background-color: #F3F9FF;
+    color: #004797;
+    border: gray 1px solid;
+    
+    
+    
+}
+.info ul {
+    display: grid;
+    justify-content: center;
+    grid-template-columns: 4fr 4fr 4fr 4fr;
+    padding-left: 20px;
+    padding-right:20px ;
+    
+}
+.info ul li{
+    display: flex;
+    justify-content: center;
+}
+
+.info li::marker{
+    content: "|";
+    color: #004797;
+}
+.titulo{
+    display: flex;
+    justify-content: center;
+    margin-top: 3vh;
+    
+}
+.ofertas ul{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr ;
+    list-style: none;
+}
+.titulo2 img{
+    width: 190vh;
+}
+.titulo2{
+    display: flex;
+    justify-content: center;
+}
