@@ -181,6 +181,147 @@
         </Center>
 
 
-  
+  <section class="blog">
+  <div class="blog-header">
+    <h2>Caring is the new marketing</h2>
+    <p>
+      The Nextcent blog is the best place to read about the latest membership insights,
+      trends and more.
+    </p>
+  </div>
+
+  <div class="blog-grid">
+    <article class="blog-card">
+      <img src="img1.jpg" alt="">
+      <div class="blog-card-text">
+        <h3>Creating Streamlined Safeguarding Processes with OneRen</h3>
+        <a href="#">Readmore →</a>
+      </div>
+    </article>
+
+    <article class="blog-card">
+      <img src="img2.jpg" alt="">
+      <div class="blog-card-text">
+        <h3>What are your safeguarding responsibilities and how can you manage them?</h3>
+        <a href="#">Readmore →</a>
+      </div>
+    </article>
+
+    <article class="blog-card">
+      <img src="img3.jpg" alt="">
+      <div class="blog-card-text">
+        <h3>Revamping the Membership Model with Triathlon Australia</h3>
+        <a href="#">Readmore →</a>
+      </div>
+    </article>
+  </div>
+</section>
+    .blog{
+  margin: 90px 0;
+}
+
+.blog-header{
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 50px;
+}
+
+.blog-header h2{
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.blog-header p{
+  color: var(--second-color);
+  font-size: 16px;
+}
+
+.blog-grid{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.blog-card{
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.blog-card img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.blog-card-text{
+  position: absolute;
+  bottom: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: white;
+  width: 85%;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.blog-card-text h3{
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.blog-card-text a{
+  color: var(--primary-color);
+  font-weight: 600;
+  text-decoration: none;
+}
+    @media screen and (max-width: 320px){
+  .blog{
+    margin: 40px 0;
+  }
+
+  .blog-header h2{
+    font-size: 28px;
+  }
+
+  .blog-header p{
+    font-size: 14px;
+  }
+
+  .blog-grid{
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+
+  .blog-card-text{
+    bottom: -30px;
+    width: 90%;
+  }
+}@media screen and (max-width: 320px){
+  .blog{
+    margin: 40px 0;
+  }
+
+  .blog-header h2{
+    font-size: 28px;
+  }
+
+  .blog-header p{
+    font-size: 14px;
+  }
+
+  .blog-grid{
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+
+  .blog-card-text{
+    bottom: -30px;
+    width: 90%;
+  }
+}
 </body>
+
 </html>
