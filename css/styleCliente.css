@@ -1,0 +1,109 @@
+
+
+body {
+  background: linear-gradient(
+    90deg,
+    rgba(2, 0, 36, 1) 0%,
+    rgba(9, 9, 121, 1) 35%,
+    rgba(0, 212, 255, 1) 100%
+  );
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+        
+
+        nav a {
+            color: #b0b0b0;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+        }
+
+        nav a:hover {
+            color: #ffffff;
+        }
+
+
+
+.nav2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+  width: 100%;
+background-color: #b0b0b0;}
+
+.nav2 img{
+    padding: 10px;
+    height: 20vh;
+    display: flex;
+    margin-left: 5vw;
+    align-items: center;
+}
+
+.nav2 .busqueda{
+    display: flex;
+    align-items: center;
+    margin-left: 0vh;
+}
+.nav2 .busqueda input{
+width: 60vh;
+height: 6vh;
+border-radius: 1vh;
+}
+.nav2 .boton{
+    display: flex;
+    align-items: center;
+    margin-left: 15vh;
+    
+}
+.nav2 .boton button {
+    color: white;
+    background: none;
+    border: none;
+    
+
+}
+.nav2 .boton img{
+    width: 12vh;
+    height: 6vh;
+    padding-right: 5vh;
+    padding-left: 5vh;
+}
+.nav2 .boton p{
+    color: rgb(241, 241, 241);
+    text-align: center;
+    
+
+}
+.nav2 .boton .separacion{
+    border-left: 2px solid white;
+    height: 7vh;
+}
+.car-card,
+.car-card.card-body{
+    background-color: transparent !important;
+    
+}
+.car-card{
+    margin-bottom: 20px;
+    align-items: center;
+    padding: 10px;
+    
+    
+}
+.car-card img {
+  height: 180px;
+  width: 180px;
+  margin: auto;        /* misma altura para todas */
+   /* muestra la imagen completa */
+}
+
+.row2{
+    padding: 20px;
+}

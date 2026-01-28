@@ -1,0 +1,101 @@
+{
+  "Popular": [
+    {
+      "id": "3",
+      "image": "./img/EldenRing.jpeg",
+      "title": "Elden Ring",
+      "categoria": "ARPG",
+      "precio": "$59.99",
+      "status": "bien",
+      "cantidad": 25
+    },
+    {
+      "id": "4",
+      "image": "./img/Zelda.jpeg",
+      "title": "Zelda",
+      "categoria": "Open-world",
+      "precio": "$59.99",
+      "status": "bien",
+      "cantidad": "70"
+    },
+    {
+      "id": "5",
+      "image": "./img/Goty.jpeg",
+      "title": "Hollow nigth",
+      "categoria": "2D",
+      "precio": "$19.99",
+      "status": "bien",
+      "cantidad": 23
+    },
+    {
+      "id": "6",
+      "image": "./img/Spider.jpeg",
+      "title": "Spider man 2",
+      "categoria": "Superhero",
+      "precio": "$59.99",
+      "status": "bien",
+      "cantidad": 23
+    },
+    {
+      "id": "def9",
+      "image": "./img/Expedition33.jpeg",
+      "title": "Expedition 34",
+      "categoria": "rpg",
+      "precio": "$19.99",
+      "status": "bien",
+      "cantidad": 18
+    },
+    {
+      "id": "6457",
+      "image": "./img/Hero.jpeg",
+      "title": "Dispatch",
+      "categoria": "Hero",
+      "precio": "$29.99",
+      "status": "bien",
+      "cantidad": 33
+    },
+    {
+      "id": "465c",
+      "image": "./img/Ratchet.jpeg",
+      "title": "Ratchet and clanck",
+      "categoria": "Hero",
+      "precio": "$29.99",
+      "status": "bien",
+      "cantidad": "34"
+    },
+    {
+      "id": "a0e6",
+      "image": "./img/Dofus.jpeg",
+      "title": "Dofus",
+      "categoria": "open-world",
+      "precio": "$19.99",
+      "status": "bien",
+      "cantidad": "3"
+    },
+    {
+      "id": "761e",
+      "image": "./img/Fifa2026.jpeg",
+      "title": "fifa26",
+      "categoria": "sport",
+      "precio": "$1.00",
+      "status": "agotado",
+      "cantidad": 0
+    }
+  ],
+  "carrito": [
+    {
+      "id": "1860",
+      "productoId": "3",
+      "title": "Elden Ring",
+      "precio": "$59.99",
+      "cantidad": 2
+    },
+    {
+      "id": "0707",
+      "productoId": "def9",
+      "title": "Expedition 34",
+      "precio": "$19.99",
+      "cantidad": 1
+    }
+  ]
+}
