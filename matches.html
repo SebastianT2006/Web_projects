@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matches - MatchFlow</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-briefcase-fill"></i> MatchFlow
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto" id="menuNavbar">
+                    <!-- Se llenará dinámicamente -->
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contenido Principal -->
+    <div class="main-container">
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col">
+                    <h1>
+                        <i class="bi bi-people"></i> 
+                        <span id="tituloSeccion">Mis Matches</span>
+                    </h1>
+                </div>
+            </div>
+
+            <!-- Filtros de Estado -->
+            <div class="card mb-4">
+                <div class="card-body">
+                    <div class="btn-group w-100" role="group">
+                        <input type="radio" class="btn-check" name="filtroEstado" id="estadoTodos" value="" checked>
+                        <label class="btn btn-outline-primary" for="estadoTodos">Todos</label>
+
+                        <input type="radio" class="btn-check" name="filtroEstado" id="estadoPendiente" value="pendiente">
+                        <label class="btn btn-outline-secondary" for="estadoPendiente">Pendientes</label>
+
+                        <input type="radio" class="btn-check" name="filtroEstado" id="estadoContactado" value="contactado">
+                        <label class="btn btn-outline-info" for="estadoContactado">Contactados</label>
+
+                        <input type="radio" class="btn-check" name="filtroEstado" id="estadoEntrevista" value="entrevista">
+                        <label class="btn btn-outline-primary" for="estadoEntrevista">En Entrevista</label>
+
+                        <input type="radio" class="btn-check" name="filtroEstado" id="estadoContratado" value="contratado">
+                        <label class="btn btn-outline-success" for="estadoContratado">Contratados</label>
+
+                        <input type="radio" class="btn-check" name="filtroEstado" id="estadoDescartado" value="descartado">
+                        <label class="btn btn-outline-danger" for="estadoDescartado">Descartados</label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Loading -->
+            <div id="loading" class="loading">
+                <div class="spinner-border text-primary" role="status">
+                    <span class="visually-hidden">Cargando...</span>
+                </div>
+            </div>
+
+            <!-- Lista de Matches -->
+            <div id="listaMatches" class="d-none">
+                <!-- Se llenará dinámicamente -->
+            </div>
+
+            <!-- Sin matches -->
+            <div id="sinMatches" class="d-none">
+                <div class="card">
+                    <div class="card-body text-center py-5">
+                        <i class="bi bi-inbox" style="font-size: 4rem; color: #6c757d;"></i>
+                        <h4 class="mt-3">No hay matches disponibles</h4>
+                        <p class="text-muted">Aún no tienes matches activos</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Detalle Match (Empresa) -->
+    <div class="modal fade" id="modalDetalleMatch" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">
+                        <i class="bi bi-info-circle"></i> Detalle del Match
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body" id="contenidoModal">
+                    <!-- Se llenará dinámicamente -->
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2026 MatchFlow. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/cache.js"></script>
+    <script src="js/matches.js"></script>
+</body>
+</html>

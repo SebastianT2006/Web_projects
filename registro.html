@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - MatchFlow</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-briefcase-fill"></i> MatchFlow
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">Iniciar Sesión</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="registro.html">Registrarse</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Formulario de Registro -->
+    <div class="main-container">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-8 col-lg-7">
+                    <div class="card">
+                        <div class="card-body p-5">
+                            <div class="text-center mb-4">
+                                <i class="bi bi-person-plus-fill" style="font-size: 4rem; color: #667eea;"></i>
+                                <h2 class="mt-3">Crear Cuenta</h2>
+                                <p class="text-muted">Únete a MatchFlow hoy</p>
+                            </div>
+
+                            <!-- Selector de Tipo de Usuario -->
+                            <div class="mb-4">
+                                <label class="form-label">Tipo de Cuenta</label>
+                                <div class="btn-group w-100" role="group">
+                                    <input type="radio" class="btn-check" name="tipoUsuario" id="tipoCandidato" value="candidato" checked>
+                                    <label class="btn btn-outline-primary" for="tipoCandidato">
+                                        <i class="bi bi-person"></i> Candidato
+                                    </label>
+
+                                    <input type="radio" class="btn-check" name="tipoUsuario" id="tipoEmpresa" value="empresa">
+                                    <label class="btn btn-outline-primary" for="tipoEmpresa">
+                                        <i class="bi bi-building"></i> Empresa
+                                    </label>
+                                </div>
+                            </div>
+
+                            <!-- Alerta de error -->
+                            <div id="alertaError" class="alert alert-danger d-none" role="alert">
+                                <i class="bi bi-exclamation-triangle-fill"></i>
+                                <span id="mensajeError"></span>
+                            </div>
+
+                            <!-- Alerta de éxito -->
+                            <div id="alertaExito" class="alert alert-success d-none" role="alert">
+                                <i class="bi bi-check-circle-fill"></i>
+                                <span id="mensajeExito"></span>
+                            </div>
+
+                            <!-- Formulario -->
+                            <form id="formRegistro">
+                                <!-- Campos Comunes -->
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">Correo Electrónico</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="password" class="form-label">Contraseña</label>
+                                    <input type="password" class="form-control" id="password" required>
+                                </div>
+
+                                <!-- Campos para Candidato -->
+                                <div id="camposCandidato">
+                                    <div class="mb-3">
+                                        <label for="nombre" class="form-label">Nombre Completo</label>
+                                        <input type="text" class="form-control" id="nombre">
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="telefono" class="form-label">Teléfono</label>
+                                        <input type="tel" class="form-control" id="telefono">
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="profesion" class="form-label">Profesión</label>
+                                        <input type="text" class="form-control" id="profesion">
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="experiencia" class="form-label">Años de Experiencia</label>
+                                        <input type="text" class="form-control" id="experiencia">
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="habilidades" class="form-label">Habilidades</label>
+                                        <textarea class="form-control" id="habilidades" rows="3" placeholder="Ej: HTML, CSS, JavaScript, React"></textarea>
+                                    </div>
+                                </div>
+
+                                <!-- Campos para Empresa -->
+                                <div id="camposEmpresa" class="d-none">
+                                    <div class="mb-3">
+                                        <label for="nombreEmpresa" class="form-label">Nombre de la Empresa</label>
+                                        <input type="text" class="form-control" id="nombreEmpresa">
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="sector" class="form-label">Sector</label>
+                                        <input type="text" class="form-control" id="sector">
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="ubicacion" class="form-label">Ubicación</label>
+                                        <input type="text" class="form-control" id="ubicacion">
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="descripcion" class="form-label">Descripción de la Empresa</label>
+                                        <textarea class="form-control" id="descripcion" rows="3"></textarea>
+                                    </div>
+                                </div>
+
+                                <div class="d-grid">
+                                    <button type="submit" class="btn btn-primary btn-lg">
+                                        <i class="bi bi-person-plus"></i> Crear Cuenta
+                                    </button>
+                                </div>
+                            </form>
+
+                            <hr class="my-4">
+
+                            <div class="text-center">
+                                <p class="text-muted">¿Ya tienes una cuenta?</p>
+                                <a href="login.html" class="btn btn-outline-primary">
+                                    <i class="bi bi-box-arrow-in-right"></i> Iniciar Sesión
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2026 MatchFlow. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Cambiar entre campos de candidato y empresa
+        var radioCandidato = document.getElementById('tipoCandidato');
+        var radioEmpresa = document.getElementById('tipoEmpresa');
+        var camposCandidato = document.getElementById('camposCandidato');
+        var camposEmpresa = document.getElementById('camposEmpresa');
+
+        radioCandidato.addEventListener('change', function() {
+            if (this.checked) {
+                camposCandidato.classList.remove('d-none');
+                camposEmpresa.classList.add('d-none');
+            }
+        });
+
+        radioEmpresa.addEventListener('change', function() {
+            if (this.checked) {
+                camposCandidato.classList.add('d-none');
+                camposEmpresa.classList.remove('d-none');
+            }
+        });
+
+        // Manejar registro
+        var formRegistro = document.getElementById('formRegistro');
+        var alertaError = document.getElementById('alertaError');
+        var mensajeError = document.getElementById('mensajeError');
+        var alertaExito = document.getElementById('alertaExito');
+        var mensajeExito = document.getElementById('mensajeExito');
+
+        formRegistro.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            alertaError.classList.add('d-none');
+            alertaExito.classList.add('d-none');
+
+            var email = document.getElementById('email').value;
+            var password = document.getElementById('password').value;
+            var tipo = document.querySelector('input[name="tipoUsuario"]:checked').value;
+
+            var nuevoUsuario = {
+                email: email,
+                password: password,
+                tipo: tipo
+            };
+
+            if (tipo === 'candidato') {
+                nuevoUsuario.nombre = document.getElementById('nombre').value;
+                nuevoUsuario.telefono = document.getElementById('telefono').value;
+                nuevoUsuario.profesion = document.getElementById('profesion').value;
+                nuevoUsuario.experiencia = document.getElementById('experiencia').value;
+                nuevoUsuario.habilidades = document.getElementById('habilidades').value;
+                nuevoUsuario.abiertoATrabajar = true;
+            } else {
+                nuevoUsuario.nombreEmpresa = document.getElementById('nombreEmpresa').value;
+                nuevoUsuario.sector = document.getElementById('sector').value;
+                nuevoUsuario.ubicacion = document.getElementById('ubicacion').value;
+                nuevoUsuario.descripcion = document.getElementById('descripcion').value;
+            }
+
+            fetch('http://localhost:3000/usuarios', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify(nuevoUsuario)
+            })
+            .then(function(response) {
+                return response.json();
+            })
+            .then(function(data) {
+                mensajeExito.textContent = 'Cuenta creada exitosamente. Redirigiendo...';
+                alertaExito.classList.remove('d-none');
+                
+                setTimeout(function() {
+                    window.location.href = 'login.html';
+                }, 2000);
+            })
+            .catch(function(error) {
+                mensajeError.textContent = 'Error al crear la cuenta. Verifica que json-server esté funcionando.';
+                alertaError.classList.remove('d-none');
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,156 @@
+{
+  "usuarios": [
+    {
+      "id": "1",
+      "email": "candidato@ejemplo.com",
+      "password": "123456",
+      "tipo": "candidato",
+      "nombre": "Juan Pérez",
+      "telefono": "555-1234",
+      "profesion": "Desarrollador Web",
+      "experiencia": "3 años",
+      "habilidades": "HTML, CSS, JavaScript, Bootstrap",
+      "abiertoATrabajar": true
+    },
+    {
+      "id": "2",
+      "email": "empresa@ejemplo.com",
+      "password": "123456",
+      "tipo": "empresa",
+      "nombreEmpresa": "Tech Solutions",
+      "sector": "Tecnología",
+      "ubicacion": "Madrid",
+      "descripcion": "Empresa líder en soluciones tecnológicas"
+    },
+    {
+      "id": "f19f",
+      "email": "asa@gmail.com",
+      "password": "asa",
+      "tipo": "candidato",
+      "nombre": "asa",
+      "telefono": "asaasa",
+      "profesion": "asa",
+      "experiencia": "asa",
+      "habilidades": "asa",
+      "abiertoATrabajar": true
+    },
+    {
+      "id": "4725",
+      "email": "kjajnkan@gmail.com",
+      "password": "1234",
+      "tipo": "candidato",
+      "nombre": "Biata Lopez",
+      "telefono": "3122450606",
+      "profesion": "Frontend",
+      "experiencia": "1",
+      "habilidades": "CSS,HTML",
+      "abiertoATrabajar": true
+    },
+    {
+      "id": "1969",
+      "email": "gualtoga@gmail.com",
+      "password": "123456",
+      "tipo": "candidato",
+      "nombre": "Gustavo Alberto",
+      "telefono": "3122450606",
+      "profesion": "Programador",
+      "experiencia": "25",
+      "habilidades": "Java,CSS",
+      "abiertoATrabajar": true
+    },
+    {
+      "id": "7bde",
+      "email": "gualtoga@gmail.com",
+      "password": "123456",
+      "tipo": "candidato",
+      "nombre": "Gustavo Alberto",
+      "telefono": "3122450606",
+      "profesion": "Programador",
+      "experiencia": "25",
+      "habilidades": "Java",
+      "abiertoATrabajar": true
+    }
+  ],
+  "ofertas": [
+    {
+      "id": "1",
+      "empresaId": 2,
+      "nombreEmpresa": "Tech Solutions",
+      "titulo": "Desarrollador Frontend",
+      "descripcion": "Buscamos desarrollador frontend con experiencia en HTML, CSS y JavaScript",
+      "requisitos": "Mínimo 2 años de experiencia",
+      "salario": "30,000 - 40,000 EUR",
+      "ubicacion": "Madrid",
+      "fechaPublicacion": "2026-01-15",
+      "activa": true
+    },
+    {
+      "id": "3b79",
+      "empresaId": "2",
+      "nombreEmpresa": "Tech Solutions",
+      "titulo": "asa",
+      "descripcion": "asa",
+      "requisitos": "asa",
+      "salario": "asa",
+      "ubicacion": "aaa",
+      "fechaPublicacion": "2026-02-01",
+      "activa": true
+    },
+    {
+      "id": "24d7",
+      "empresaId": "2",
+      "nombreEmpresa": "Tech Solutions",
+      "titulo": "asa2",
+      "descripcion": "asa",
+      "requisitos": "asa",
+      "salario": "asa",
+      "ubicacion": "asa",
+      "fechaPublicacion": "2026-02-01",
+      "activa": true
+    }
+  ],
+  "matches": [
+    {
+      "id": "1",
+      "empresaId": 2,
+      "candidatoId": 1,
+      "ofertaId": 1,
+      "estado": "contactado",
+      "fechaCreacion": "2026-01-20",
+      "notas": ""
+    },
+    {
+      "id": "e112",
+      "empresaId": "2",
+      "candidatoId": "f19f",
+      "ofertaId": "3b79",
+      "estado": "contactado",
+      "fechaCreacion": "2026-02-01"
+    },
+    {
+      "id": "1a84",
+      "empresaId": "2",
+      "candidatoId": "f19f",
+      "ofertaId": "",
+      "estado": "contratado",
+      "fechaCreacion": "2026-02-01"
+    },
+    {
+      "id": "52e5",
+      "empresaId": "2",
+      "candidatoId": "4725",
+      "ofertaId": "24d7",
+      "estado": "contratado",
+      "fechaCreacion": "2026-02-01"
+    },
+    {
+      "id": "bbce",
+      "empresaId": "2",
+      "candidatoId": "1969",
+      "ofertaId": "1",
+      "estado": "contratado",
+      "fechaCreacion": "2026-02-01"
+    }
+  ],
+  "reservas": []
+}
