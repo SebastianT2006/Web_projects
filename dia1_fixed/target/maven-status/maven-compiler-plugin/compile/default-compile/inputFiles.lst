@@ -1,0 +1,14 @@
+/home/cohorte6/Descargas/dia1_fixed (2)/dia1_fixed/src/main/java/com/lab1/dia1/Dia1Application.java
+/home/cohorte6/Descargas/dia1_fixed (2)/dia1_fixed/src/main/java/com/lab1/dia1/controller/CategoryController.java
+/home/cohorte6/Descargas/dia1_fixed (2)/dia1_fixed/src/main/java/com/lab1/dia1/controller/ChatSocketController.java
+/home/cohorte6/Descargas/dia1_fixed (2)/dia1_fixed/src/main/java/com/lab1/dia1/controller/LibroController.java
+/home/cohorte6/Descargas/dia1_fixed (2)/dia1_fixed/src/main/java/com/lab1/dia1/controller/WebSocketConfig.java
+/home/cohorte6/Descargas/dia1_fixed (2)/dia1_fixed/src/main/java/com/lab1/dia1/controller/ui/LibroUIController.java
+/home/cohorte6/Descargas/dia1_fixed (2)/dia1_fixed/src/main/java/com/lab1/dia1/model/Category.java
+/home/cohorte6/Descargas/dia1_fixed (2)/dia1_fixed/src/main/java/com/lab1/dia1/model/Libro.java
+/home/cohorte6/Descargas/dia1_fixed (2)/dia1_fixed/src/main/java/com/lab1/dia1/model/Mensaje.java
+/home/cohorte6/Descargas/dia1_fixed (2)/dia1_fixed/src/main/java/com/lab1/dia1/repository/LibroRepository.java
+/home/cohorte6/Descargas/dia1_fixed (2)/dia1_fixed/src/main/java/com/lab1/dia1/repository/MensajeRepository.java
+/home/cohorte6/Descargas/dia1_fixed (2)/dia1_fixed/src/main/java/com/lab1/dia1/service/BotIAService.java
+/home/cohorte6/Descargas/dia1_fixed (2)/dia1_fixed/src/main/java/com/lab1/dia1/service/LibroService.java
+/home/cohorte6/Descargas/dia1_fixed (2)/dia1_fixed/src/main/java/com/lab1/dia1/service/MensajeService.java
