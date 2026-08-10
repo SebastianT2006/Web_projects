@@ -1,0 +1,54 @@
+{
+  "Users": [
+    {
+      "id": "a49b",
+      "correo": "pedrito",
+      "password": "123",
+      "profesion": "sistemas",
+      "experiencia": "12",
+      "rol": "candidato",
+      "firstName": "imsael",
+      "lastName": "Gomez",
+      "descripcion": "hola",
+      "telefono": "",
+      "linkedin": "",
+      "portfolio": "",
+      "estado": "activo",
+      "estadoProceso": "contactado"
+    },
+    {
+      "id": "f2bb",
+      "correo": "e",
+      "password": "123",
+      "nombreEmpresa": "Tech Corp",
+      "tipo": "Software",
+      "descripcion": "Empresa de tecnología",
+      "rol": "company"
+    },
+    {
+      "id": "ee3b3579-27d4-4a6b-8467-eec4b010ae4a",
+      "correo": "sebas",
+      "password": "1234",
+      "firstName": "Sebastian",
+      "lastName": "Lopez",
+      "profesion": "sistemas",
+      "experiencia": "12",
+      "rol": "candidato",
+      "estado": "activo",
+      "estadoProceso": "pendiente",
+      "descripcion": "holi",
+      "telefono": "",
+      "linkedin": "",
+      "portfolio": ""
+    },
+    {
+      "id": "3cc0aeae-382f-45b8-83de-41e44245870f",
+      "correo": "a",
+      "password": "a",
+      "nombreEmpresa": "Empresa",
+      "tipo": "a",
+      "descripcion": "a",
+      "rol": "company"
+    }
+  ]
+}
