@@ -1,0 +1,14 @@
+com/lab1/dia1/repository/LibroRepository.class
+com/lab1/dia1/service/LibroService.class
+com/lab1/dia1/model/Libro.class
+com/lab1/dia1/controller/ChatSocketController.class
+com/lab1/dia1/service/MensajeService.class
+com/lab1/dia1/Dia1Application.class
+com/lab1/dia1/controller/CategoryController.class
+com/lab1/dia1/controller/LibroController.class
+com/lab1/dia1/model/Category.class
+com/lab1/dia1/service/BotIAService.class
+com/lab1/dia1/model/Mensaje.class
+com/lab1/dia1/controller/ui/LibroUIController.class
+com/lab1/dia1/repository/MensajeRepository.class
+com/lab1/dia1/controller/WebSocketConfig.class
