@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>ChatTech - Sala Inteligente</title>
+    <script src="https://cdn.jsdelivr.net/npm/sockjs-client@1/dist/sockjs.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/stomp.js/2.3.3/stomp.min.js"></script>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .chat-box { border: 1px solid #ccc; height: 400px; overflow-y: scroll; padding: 15px; background-color: #f9f9f9;}
+        .msg { margin-bottom: 10px; padding: 10px; border-radius: 8px; max-width: 80%;}
+        .msg-usuario { background-color: #d1ecf1; margin-left: auto; text-align: right;}
+        .msg-bot { background-color: #d4edda; margin-right: auto;}
+        .remitente { font-weight: bold; font-size: 0.9em; display: block; margin-bottom: 4px;}
+        .input-area { margin-top: 15px; display: flex; gap: 10px;}
+        input[type="text"] { padding: 10px; flex-grow: 1; border: 1px solid #ccc; border-radius: 4px;}
+        button { padding: 10px 20px; background-color: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer;}
+    </style>
+</head>
+<body>
+
+    <h1>Sala de Chat Asistida por IA</h1>
+    
+    <!-- Historial renderizado por Thymeleaf (MongoDB) -->
+    <div id="chat-box" class="chat-box">
+        <div th:each="msg : ${historial}" 
+             th:classappend="${msg.remitente == 'LibroBot IA'} ? 'msg msg-bot' : 'msg msg-usuario'">
+            <span class="remitente" th:text="${msg.remitente}">Usuario</span>
+            <span th:text="${msg.contenido}">Texto del mensaje</span>
+        </div>
+    </div>
+
+    <div class="input-area">
+        <input type="text" id="remitente" placeholder="Tu Nombre..." style="flex-grow: 0; width: 150px;" required>
+        <input type="text" id="mensaje" placeholder="Escribe un mensaje a la IA o a otros usuarios..." required>
+        <button onclick="enviarMensaje()">Enviar</button>
+    </div>
+
+    <script>
+        var stompClient = null;
+
+        function conectar() {
+            var socket = new SockJS('/chat-websocket');
+            stompClient = Stomp.over(socket);
+            stompClient.connect({}, function (frame) {
+                stompClient.subscribe('/tema/mensajes', function (respuesta) {
+                    mostrarMensaje(JSON.parse(respuesta.body));
+                });
+            });
+        }
+
+        function enviarMensaje() {
+            var remitente = document.getElementById('remitente').value;
+            var contenido = document.getElementById('mensaje').value;
+            if(contenido.trim() === '') return;
+            stompClient.send("/app/enviar", {}, JSON.stringify({'remitente': remitente, 'contenido': contenido}));
+            document.getElementById('mensaje').value = '';
+        }
+
+        function mostrarMensaje(msg) {
+            var chatBox = document.getElementById('chat-box');
+            var nuevoMensaje = document.createElement('div');
+            var claseTipo = (msg.remitente === 'LibroBot IA') ? 'msg msg-bot' : 'msg msg-usuario';
+            nuevoMensaje.className = claseTipo;
+            nuevoMensaje.innerHTML = "<span class='remitente'>" + msg.remitente + "</span> <span>" + msg.contenido + "</span>";
+            chatBox.appendChild(nuevoMensaje);
+            chatBox.scrollTop = chatBox.scrollHeight;
+        }
+
+        window.onload = conectar;
+    </script>
+</body>
+</html>
