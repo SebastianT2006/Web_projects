@@ -1,0 +1,138 @@
+{
+  "Popular": [
+    {
+      "id": "1",
+      "image": "./img/car.png",
+      "title": "Koenigsegg",
+      "categoria": "Sport",
+      "span1": "90L",
+      "span2": "Manual",
+      "span3": "2 People",
+      "precio": "$99.00 / day",
+      "favorito": true
+    },
+    {
+      "id": "2",
+      "image": "./img/car (1).png",
+      "title": "Nissan GT-R",
+      "categoria": "Sport",
+      "span1": "80L",
+      "span2": "Manual",
+      "span3": "2 People",
+      "precio": "$80.00 / day",
+      "favorito": true
+    },
+    {
+      "id": "3",
+      "image": "./img/car (2).png",
+      "title": "Rolls - Royce",
+      "categoria": "Sedan",
+      "span1": "70L",
+      "span2": "Manual",
+      "span3": "4 People",
+      "precio": "$96.00 / day",
+      "favorito": false
+    },
+    {
+      "id": "4",
+      "image": "./img/car (1).png",
+      "title": "Nissan GT-R",
+      "categoria": "Sport",
+      "span1": "80L",
+      "span2": "Manual",
+      "span3": "2 People",
+      "precio": "$80.00 / day",
+      "favorito": false
+    }
+  ],
+  "recomendaciones": [
+    {
+      "id": "1",
+      "image": "./img/car (3).png",
+      "title": "All New Rush",
+      "categoria": "SUV",
+      "span1": "70L",
+      "span2": "Manual",
+      "span3": "6 People",
+      "precio": "$72.00 / day",
+      "favorito": true
+    },
+    {
+      "id": "2",
+      "image": "./img/car (4).png",
+      "title": "CR - V",
+      "categoria": "SUV",
+      "span1": "80L",
+      "span2": "Manual",
+      "span3": "6 People",
+      "precio": "$80.00 / day",
+      "favorito": true
+    },
+    {
+      "id": "3",
+      "image": "./img/car (5).png",
+      "title": "All New Terios",
+      "categoria": "SUV",
+      "span1": "90L",
+      "span2": "Manual",
+      "span3": "6 People",
+      "precio": "$74.00 / day",
+      "favorito": false
+    },
+    {
+      "id": "4",
+      "image": "./img/car (4).png",
+      "title": "CR - V",
+      "categoria": "SUV",
+      "span1": "80L",
+      "span2": "Manual",
+      "span3": "6 People",
+      "precio": "$80.00 / day",
+      "favorito": true
+    },
+    {
+      "id": "5",
+      "image": "./img/car (7).png",
+      "title": "MG ZX Exclusive",
+      "categoria": "Hatchback",
+      "span1": "70L",
+      "span2": "Manual",
+      "span3": "4 People",
+      "precio": "$76.00 / day",
+      "favorito": false
+    },
+    {
+      "id": "6",
+      "image": "./img/car (8).png",
+      "title": "New MG ZS",
+      "categoria": "SUV",
+      "span1": "80L",
+      "span2": "Manual",
+      "span3": "6 People",
+      "precio": "$80.00 / day",
+      "favorito": false
+    },
+    {
+      "id": "7",
+      "image": "./img/car (7).png",
+      "title": "MG ZX Excite",
+      "categoria": "Hatchback",
+      "span1": "90L",
+      "span2": "Manual",
+      "span3": "4 People",
+      "precio": "$74.00 / day",
+      "favorito": false
+    },
+    {
+      "id": "8",
+      "image": "./img/car (8).png",
+      "title": "New MG ZS",
+      "categoria": "SUV",
+      "span1": "80L",
+      "span2": "Manual",
+      "span3": "6 People",
+      "precio": "$80.00 / day",
+      "favorito": false
+    }
+  ]
+}
