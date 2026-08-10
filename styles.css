@@ -1,0 +1,51 @@
+body {
+    background-image: url("WhatsApp\ Image\ 2025-11-28\ at\ 3.48.19\ PM.jpeg");
+    background-repeat: no-repeat;
+    background: size 100px;; /* Para que la imagen se vea completa */
+    background-position: center;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 0;
+}
+
+.frase{
+    font-family: 'Arial', sans-serif;
+    font-size: 36px;
+    font-weight: bold;
+    text-align: center;
+    color: #ffffff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+.container{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 105vh;
+}
+
+.home-button {
+    /* 1. Transparencia del Fondo */
+    background-color: transparent; 
+    
+    /* 2. Visibilidad (Borde y Texto) */
+    border: none;
+    color: #8700f5;           /* Color del texto */
+    
+    /* 3. Estilos de Apariencia */
+    padding: 10px 20px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.5s;
+    }
+
+.home-button h1{
+    -webkit-text-stroke: 1px white;
+}
+
+/* 4. Efecto de Interacción (Hover) */
+.home-button:hover {
+    border: #ffffff;
+    color: rgb(241, 129, 0);              /* Cambiar el texto a blanco */
+}
+
